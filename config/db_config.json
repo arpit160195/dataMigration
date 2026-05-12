@@ -1,0 +1,18 @@
+{
+  "source": {
+    "type": "mysql",
+    "host": "localhost",
+    "user": "root",
+    "password": "root",
+    "database": "testdb",
+    "port": 3306
+  },
+  "target": {
+    "type": "postgres",
+    "host": "localhost",
+    "user": "admin",
+    "password": "password",
+    "database": "firstdb",
+    "port": 5432
+  }
+}
